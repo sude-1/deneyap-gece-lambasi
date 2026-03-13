@@ -23,7 +23,6 @@ Sistem, ortamın aydınlık seviyesini ölçmek için bir gerilim bölücü devr
 
 ## 📸 Proje Görseli
 ![Devre Görseli](AkilliGeceLambasi.png)
-*(Not: Bu satırdaki parantez içine kendi yüklediğin fotoğrafın tam dosya adını yazmalısın, örn: `ldr_devre.png`)*
 
 ## 💻 Kurulum ve Kullanım
 1. Devreyi breadboard üzerinde kurun (LDR ve 10k direnci seri bağlayıp orta noktadan Deneyap Kart'ın analog pinine giriş yapın).
